@@ -1,3 +1,8 @@
+## 1.0.1
+
+- Updated `repository` and `issue_tracker` URLs in `pubspec.yaml` to match the
+  GitHub repository.
+
 ## 1.0.0
 
 Initial release.
