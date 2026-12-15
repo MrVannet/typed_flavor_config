@@ -1,0 +1,15 @@
+{
+  "flavor": "prod",
+  "appName": "My App prod",
+  "applicationId": "com.demoflavor.mobile",
+  "baseUrl": "https://prod.example.com",
+  "enableLogging": false,
+  "timeoutSeconds": 30,
+  "features": {
+    "payment": true
+  },
+  "variables": {
+    "currency": "USD"
+  }
+}
+

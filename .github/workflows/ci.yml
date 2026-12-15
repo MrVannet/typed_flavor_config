@@ -1,0 +1,59 @@
+name: Flutter CI
+
+on:
+  push:
+    branches: [develop, main]
+  pull_request:
+
+jobs:
+  package:
+    name: Package
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.24.0
+          cache: true
+
+      - run: flutter pub get
+
+      - name: Verify formatting
+        run: dart format --output=none --set-exit-if-changed .
+
+      - name: Analyze
+        run: flutter analyze --fatal-infos
+
+      - name: Test
+        run: flutter test --coverage
+
+      - name: Check the published archive
+        run: flutter pub publish --dry-run
+
+  example:
+    name: Example
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.24.0
+          cache: true
+
+      - name: Install dependencies
+        working-directory: example
+        run: flutter pub get
+
+      - name: Analyze
+        working-directory: example
+        run: flutter analyze --fatal-infos
+
+      - name: Test
+        working-directory: example
+        run: flutter test
+
+      - name: Build the dev flavor
+        working-directory: example
+        run: flutter build apk --debug -t lib/main_dev.dart --flavor dev

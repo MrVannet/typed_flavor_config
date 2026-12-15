@@ -1,0 +1,44 @@
+# NOTE: pub uses this file INSTEAD OF .gitignore when building the archive,
+# so everything that must stay out of the package is repeated here.
+
+# Build output and tooling caches
+.dart_tool/
+build/
+coverage/
+doc/api/
+.gradle/
+.packages
+.pub/
+.pub-cache/
+pubspec_overrides.yaml
+
+# Editor / OS noise
+.DS_Store
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+*.log
+*.swp
+
+# Repo tooling that consumers do not need
+.github/
+.gitignore
+
+# The example ships as readable Dart source only: its generated native
+# scaffolding is ~6 MB of Gradle caches, Xcode ephemera and platform runners.
+example/android/
+example/ios/
+example/macos/
+example/linux/
+example/windows/
+example/web/
+example/.metadata
+example/.gitignore
+example/pubspec.lock
+example/analysis_options.yaml
+
+# Symbolication / obfuscation
+app.*.symbols
+app.*.map.json

@@ -1,0 +1,15 @@
+{
+  "flavor": "staging",
+  "appName": "My App staging",
+  "applicationId": "com.demoflavor.staging",
+  "baseUrl": "https://staging.example.com",
+  "enableLogging": false,
+  "timeoutSeconds": 30,
+  "features": {
+    "payment": true
+  },
+  "variables": {
+    "currency": "USD"
+  }
+}
+

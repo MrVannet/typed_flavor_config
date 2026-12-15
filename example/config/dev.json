@@ -1,0 +1,15 @@
+{
+  "flavor": "dev",
+  "appName": "My App dev",
+  "applicationId": "com.demoflavor.dev",
+  "baseUrl": "https://dev.example.com",
+  "enableLogging": true,
+  "timeoutSeconds": 30,
+  "features": {
+    "payment": false
+  },
+  "variables": {
+    "currency": "USD"
+  }
+}
+

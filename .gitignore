@@ -1,0 +1,47 @@
+# Miscellaneous
+*.class
+*.log
+*.swp
+.DS_Store
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code
+.vscode/
+
+# Dart / Flutter / Pub
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+.pub-cache/
+build/
+coverage/
+doc/api/
+pubspec_overrides.yaml
+
+# Gradle
+.gradle/
+**/android/local.properties
+**/android/.gradle/
+**/android/captures/
+
+# Xcode / CocoaPods
+**/ios/Flutter/.last_build_id
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/macos/Flutter/ephemeral/
+**/macos/Flutter/Flutter-Generated.xcconfig
+**/Pods/
+**/*.xcuserstate
+**/xcuserdata/
+
+# Symbolication / obfuscation
+app.*.symbols
+app.*.map.json

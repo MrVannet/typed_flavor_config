@@ -1,0 +1,15 @@
+{
+  "flavor": "uat",
+  "appName": "My App uat",
+  "applicationId": "com.demoflavor.uat",
+  "baseUrl": "https://uat.example.com",
+  "enableLogging": false,
+  "timeoutSeconds": 30,
+  "features": {
+    "payment": true
+  },
+  "variables": {
+    "currency": "USD"
+  }
+}
+
