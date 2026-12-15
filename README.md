@@ -1,4 +1,4 @@
-# flavor_config
+# typed_flavor_config
 
 Type-safe Flutter environment configuration, feature flags, application ID management, and flavor banners.
 
@@ -23,7 +23,7 @@ Type-safe Flutter environment configuration, feature flags, application ID manag
 
 ## Overview
 
-`flavor_config` manages multiple environments (`dev`, `staging`, `uat`, `prod`, or
+`typed_flavor_config` manages multiple environments (`dev`, `staging`, `uat`, `prod`, or
 custom flavors) across a Flutter application, from a single validated object.
 
 ### Key Features
@@ -47,13 +47,13 @@ custom flavors) across a Flutter application, from a single validated object.
 
 ```yaml
 dependencies:
-  flavor_config: ^1.0.0
+  typed_flavor_config: ^1.0.0
 ```
 
 ### 2. Generate the configuration files
 
 ```bash
-dart run flavor_config init
+dart run typed_flavor_config init
 ```
 
 This writes `config/dev.json`, `config/staging.json`, `config/uat.json` and
@@ -79,7 +79,7 @@ result with `FlavorConfig.initialize` so the rest of the app can reach it:
 
 ```dart
 // lib/app.dart
-import 'package:flavor_config/flavor_config.dart';
+import 'package:typed_flavor_config/typed_flavor_config.dart';
 import 'package:flutter/material.dart';
 
 Future<void> bootstrap(Flavor flavor) async {
@@ -101,7 +101,7 @@ Then give each flavor an entry point:
 
 ```dart
 // lib/main_dev.dart
-import 'package:flavor_config/flavor_config.dart';
+import 'package:typed_flavor_config/typed_flavor_config.dart';
 import 'app.dart';
 
 Future<void> main() => bootstrap(Flavor.dev);
@@ -109,7 +109,7 @@ Future<void> main() => bootstrap(Flavor.dev);
 
 ```dart
 // lib/main.dart — production
-import 'package:flavor_config/flavor_config.dart';
+import 'package:typed_flavor_config/typed_flavor_config.dart';
 import 'app.dart';
 
 Future<void> main() => bootstrap(Flavor.prod);
@@ -245,7 +245,7 @@ or booleans; numbers and booleans are converted to strings.
 
 ```dart
 // lib/main_qa.dart
-import 'package:flavor_config/flavor_config.dart';
+import 'package:typed_flavor_config/typed_flavor_config.dart';
 import 'app.dart';
 
 Future<void> main() => bootstrap(Flavor.parse('qa'));

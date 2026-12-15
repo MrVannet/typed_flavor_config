@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:flavor_config/flavor_config.dart';
+import 'package:typed_flavor_config/typed_flavor_config.dart';
 
 Future<void> bootstrap(Flavor flavor) async {
   WidgetsFlutterBinding.ensureInitialized();

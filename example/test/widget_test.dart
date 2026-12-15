@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:flavor_config/flavor_config.dart';
+import 'package:typed_flavor_config/typed_flavor_config.dart';
 import 'package:my_example_app/app.dart';
 
 void main() {

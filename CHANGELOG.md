@@ -12,7 +12,7 @@ Initial release.
   compile-time `--dart-define` values.
 - `FlavorBanner`, which labels every non-production build and renders nothing
   in production.
-- `dart run flavor_config init` to generate starter configuration files.
+- `dart run typed_flavor_config init` to generate starter configuration files.
 
 ### Production safety
 

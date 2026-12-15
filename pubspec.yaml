@@ -1,8 +1,8 @@
-name: flavor_config
+name: typed_flavor_config
 description: Type-safe Flutter environment configuration, feature flags and flavor banners.
 version: 1.0.0
-repository: https://gitlab.com/flutter_package1/flavor_config
-issue_tracker: https://gitlab.com/flutter_package1/flavor_config/-/issues
+repository: https://github.com/MrVannet/flavor_config
+issue_tracker: https://github.com/MrVannet/flavor_config/issues
 
 topics:
   - flavor
@@ -25,4 +25,4 @@ dev_dependencies:
   flutter_lints: ^5.0.0
 
 executables:
-  flavor_config:
+  typed_flavor_config:

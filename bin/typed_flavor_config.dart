@@ -3,7 +3,7 @@ import 'dart:convert';
 
 void main(List<String> args) {
   if (args.length != 1 || args.first != 'init') {
-    stdout.writeln('Usage: dart run flavor_config init');
+    stdout.writeln('Usage: dart run typed_flavor_config init');
     exitCode = 64;
     return;
   }

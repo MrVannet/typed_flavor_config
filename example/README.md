@@ -1,6 +1,6 @@
-# flavor_config example
+# typed_flavor_config example
 
-A runnable Flutter app showing `flavor_config` across four environments:
+A runnable Flutter app showing `typed_flavor_config` across four environments:
 `dev`, `staging`, `uat` and `prod`.
 
 ## What it demonstrates
