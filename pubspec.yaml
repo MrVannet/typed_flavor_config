@@ -1,6 +1,6 @@
 name: typed_flavor_config
 description: Type-safe Flutter environment configuration, feature flags and flavor banners.
-version: 1.0.1
+version: 1.0.2
 repository: https://github.com/MrVannet/typed_flavor_config
 issue_tracker: https://github.com/MrVannet/typed_flavor_config/issues
 

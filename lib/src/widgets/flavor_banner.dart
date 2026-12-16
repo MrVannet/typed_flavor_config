@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 
 import '../core/flavor_config.dart';
 
@@ -35,7 +35,7 @@ class FlavorBanner extends StatelessWidget {
   const FlavorBanner({
     super.key,
     required this.child,
-    this.color = Colors.deepOrange,
+    this.color = const Color(0xFFFF5722),
     this.location = BannerLocation.topEnd,
     this.config,
   });

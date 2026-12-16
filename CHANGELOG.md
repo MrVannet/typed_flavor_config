@@ -1,3 +1,10 @@
+## 1.0.2
+
+- Switched `FlavorBanner` from `package:flutter/material.dart` to
+  `package:flutter/widgets.dart` to avoid `material.dart` deprecation warnings
+  on newer Flutter SDKs while keeping compatibility with Flutter `>=3.24.0`.
+- Added library-level documentation in `lib/typed_flavor_config.dart`.
+
 ## 1.0.1
 
 - Updated `repository` and `issue_tracker` URLs in `pubspec.yaml` to match the
